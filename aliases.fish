@@ -6,7 +6,7 @@ if type -q eza
 else
     alias ls="ls --color=auto --group-directories-first -h"
 end
-type -q zoxide && alias cd="z"
+type -q z && alias cd="z"
 type -q bat && alias cat="bat"
 
 function open

@@ -10,7 +10,7 @@ if command -v eza > /dev/null 2>&1; then
 else
     alias ls="ls --color=auto --group-directories-first -h"
 fi
-command -v zoxide > /dev/null 2>&1 && alias cd="z"
+command -v z > /dev/null 2>&1 && alias cd="z"
 command -v bat > /dev/null 2>&1 && alias cat="bat"
 
 open() (
