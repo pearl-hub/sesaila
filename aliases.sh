@@ -13,6 +13,9 @@ fi
 command -v z > /dev/null 2>&1 && alias cd="z"
 command -v bat > /dev/null 2>&1 && alias cat="bat"
 
+command -v htop > /dev/null 2>&1 && alias top="htop"
+command -v btop > /dev/null 2>&1 && alias top="btop"
+
 open() (
   xdg-open "$@" &
 )
